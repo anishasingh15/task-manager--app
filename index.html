@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager App</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h2>Task Manager</h2>
+
+        <!-- Dark Mode Icon -->
+        <button onclick="toggleDark()" class="dark-toggle" title="Toggle Dark Mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="taskInput" placeholder="Enter task">
+
+        <select id="priority">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text"
+           class="search"
+           placeholder="Search task..."
+           onkeyup="searchTask(this.value)">
+
+    <!-- Filters -->
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+    </div>
+
+    <!-- Counter -->
+    <div id="counter" class="counter-box"></div>
+
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

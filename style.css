@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+    background: #f4f6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* App Box */
+.app {
+    width: 450px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #1f2937;
+}
+
+.dark-toggle {
+    background: #111827;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+/* Controls */
+.controls {
+    display: flex;
+    gap: 14px;           
+    margin: 12px 0;
+}
+
+/* Input & Priority Dropdown */
+input, select {
+    padding: 12px 14px;   
+    font-size: 16px;      
+    border-radius: 8px;   
+    border: 1px solid #ccc;
+    flex: 1;              
+}
+
+/* Add Button */
+button {
+    background: #2563eb;    
+    color: white;
+    border: none;
+    padding: 10px 16px;     
+    font-size: 16px;        
+    font-weight: 600;       
+    border-radius: 8px;     
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;     
+    transform: scale(1.05);  
+}
+
+
+
+/* Search */
+.search {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.filters button {
+    background: #e5e7eb;
+    color: #000;
+}
+
+/* Counter */
+.counter-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;   /* 👈 niche space */
+}
+
+.counter-box span {
+    background: #e5e7eb;
+    color: #000;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Task List */
+li {
+    list-style: none;
+    background: #f1f5f9;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:15px;
+}
+li span{
+    flex:1;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+li button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;          
+    font-size: 18px;       
+    border-radius: 6px;    
+    transition: 0.2s;     
+}
+
+li button:hover {
+    transform: scale(1.2);   
+    background: rgba(0,0,0,0.05);  
+}
+
+
+/* Priority */
+.priority-High { border-left: 6px solid red; }
+.priority-Medium { border-left: 6px solid orange; }
+.priority-Low { border-left: 6px solid green; }
+
+/* ICON BUTTONS (Edit / Delete) */
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 4px;
+    margin-left: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn.edit {
+    color: #2563eb;
+}
+
+.icon-btn.delete {
+    color: #dc2626;
+}
+
+.icon-btn:hover {
+    transform: scale(1.15);
+    opacity: 0.85;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #111827;
+}
+
+body.dark .app {
+    background: #1f2933;
+    color: white;
+}
+
+body.dark li {
+    background: #374151;
+}
+
+body.dark .icon-btn.edit {
+    color: #60a5fa;
+}
+
+body.dark .icon-btn.delete {
+    color: #f87171;
+}
